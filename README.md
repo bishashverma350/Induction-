@@ -1,6 +1,6 @@
 # Induction-
 Bishash verma (IT department gndec Ludhiana)
-Day 1
+##Day 1
 8:30 to 9:30- We were at gurudwara sahib<br>
 
 from 9:40am - Snacks were being distributed to the students.<br>
@@ -20,7 +20,7 @@ Then our HOD of Applied Science, Dr. Harpreet Kaur Grewal, gave a brief speech a
 <br>
 She gave a speech about being persistant, motivated,being pateint, and to do hardwork towards our goal.
 The session is ended at 3 pm
-Day 2
+##Day 2
 The English proficiency test will take place from 9:30 to 10:30.
 - The test will be held in Room No. F-112.<br>
 
